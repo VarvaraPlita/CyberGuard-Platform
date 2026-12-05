@@ -134,3 +134,46 @@ Under active development.
 ## Disclaimer
 
 This project is intended for educational, research, and defensive cybersecurity purposes. It should not be considered a replacement for production-grade security controls or professional security assessments.
+
+
+
+---
+
+## 📸 Application Screenshots
+
+### Security Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### AI Phishing Detection
+
+**Phishing Detection**
+![Phishing Detector](screenshots/phishing-detector.png)
+
+**Legitimate Email Detection**
+![Legitimate Email](screenshots/phishing-legitimate.png)
+
+### Email Breach Checker
+![Email Breach Checker](screenshots/email-breach-checker.png)
+
+### URL Sandbox Analysis
+
+**Single URL Analysis**
+![URL Analysis](screenshots/url-sandbox.png)
+
+**Batch URL Analysis**
+![Batch Analysis](screenshots/url-sandbox-batch.png)
+
+### Generative AI Threat Analyzer
+![Threat Analyzer](screenshots/threat-analyzer.png)
+
+### User Authentication
+
+| Login | Registration |
+|---|---|
+| ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
+
+### User Interface Customization
+
+| Accent Color | Theme Settings |
+|---|---|
+| ![Accent](screenshots/settings-accent.png) | ![Theme](screenshots/settings-theme.png) |
