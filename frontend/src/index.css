@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #7c3aed;
+  --primary-hover: #6b21a8;
+  --sidebar-accent: #a78bfa;
+  --sidebar-hover: #c7bfff;
+
+  --bg: #f5f5fa;
+  --surface: #ffffff;
+  --text: #1e1b4b;
+  --muted-text: #555555;
+
+  --sidebar: #1e1b4b;
+  --sidebar-text: #e0e0e0;
+
+  --danger: #ef4444;
+  --danger-hover: #dc2626;
+}
+
+[data-theme="dark"] {
+  --bg: #0b1020;
+  --surface: #111833;
+  --text: #f3f4f6;
+  --muted-text: #cbd5e1;
+
+  --sidebar: #0f1630;
+  --sidebar-text: #e9e7ff;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--bg) !important;
+  color: var(--text) !important;
+  font-family: Inter, sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* wrappers */
+.dashboard-container,
+.container,
+.main,
+.main-content,
+.content,
+.checker-section,
+.cards-section {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+/* sidebar */
+.sidebar {
+  background: var(--sidebar) !important;
+}
+
+.sidebar h2 {
+  color: var(--sidebar-accent) !important;
+}
+
+.sidebar a {
+  color: var(--sidebar-text) !important;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  color: var(--sidebar-hover) !important;
+}
+
+/* surfaces */
+.topbar,
+.section,
+.form-box,
+.form-container,
+.card,
+.result,
+.result-box,
+.hint {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+}
+
+/* topbar text */
+.topbar,
+.topbar div,
+.topbar .logo,
+.topbar .user {
+  color: var(--text) !important;
+}
+
+/* headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.section h2,
+.form-box h2,
+.form-container h2,
+.card h3 {
+  color: var(--text) !important;
+}
+
+/* normal text */
+p,
+span,
+label,
+li,
+strong,
+em,
+.result,
+.result-box,
+.form-box,
+.form-container,
+.card,
+.card p {
+  color: var(--muted-text) !important;
+}
+
+/* stronger text for headings/important labels */
+.section h2 strong,
+.form-box h2 strong,
+.form-container h2 strong,
+.card h3 strong,
+.topbar strong {
+  color: var(--text) !important;
+}
+
+/* borders / accents */
+.section h2,
+.result,
+.result-box,
+.hint,
+.card {
+  border-left-color: var(--primary) !important;
+}
+
+/* buttons */
+.section button,
+.form-box button,
+.form-container button,
+button[type="submit"] {
+  background: var(--primary) !important;
+  color: #ffffff !important;
+  border: none !important;
+}
+
+.section button:hover,
+.form-box button:hover,
+.form-container button:hover,
+button[type="submit"]:hover {
+  background: var(--primary-hover) !important;
+}
+
+/* logout button remains red */
+.logout-button {
+  background: var(--danger) !important;
+  color: #ffffff !important;
+}
+
+.logout-button:hover {
+  background: var(--danger-hover) !important;
+}
+
+/* inputs */
+input,
+textarea,
+select {
+  background: #ffffff !important;
+  color: #111827 !important;
+  border: 1px solid #cccccc !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #6b7280 !important;
+}
+
+/* dark mode: keep form controls readable */
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select {
+  background: #f3f4f6 !important;
+  color: #111827 !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+[data-theme="dark"] input::placeholder,
+[data-theme="dark"] textarea::placeholder {
+  color: #6b7280 !important;
+}
+
+/* specific fixes for pages with hardcoded text colors */
+[data-theme="dark"] .card h3,
+[data-theme="dark"] .card p,
+[data-theme="dark"] .form-container h2,
+[data-theme="dark"] .form-box h2,
+[data-theme="dark"] .topbar .logo,
+[data-theme="dark"] .topbar .user,
+[data-theme="dark"] .topbar div,
+[data-theme="dark"] .result,
+[data-theme="dark"] .result-box {
+  color: var(--text) !important;
+}
+
+[data-theme="dark"] .card p,
+[data-theme="dark"] .result p,
+[data-theme="dark"] .result-box p,
+[data-theme="dark"] .form-box p,
+[data-theme="dark"] .form-container p {
+  color: var(--muted-text) !important;
+}

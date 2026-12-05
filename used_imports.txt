@@ -1,0 +1,13 @@
+app
+fastapi
+h5py
+joblib
+numpy
+pandas
+passlib
+predict
+pydantic
+sklearn
+sqlalchemy
+tensorflow
+traceback

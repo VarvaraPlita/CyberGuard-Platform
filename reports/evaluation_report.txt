@@ -1,0 +1,33 @@
+PHISHING DETECTION – EVALUATION REPORT
+=============================================
+
+1. Dataset Summary
+- total_samples: 50000
+- phishing_samples: 25000
+- legit_samples: 25000
+- train_samples: 40000
+- test_samples: 10000
+- language_distribution:
+  * en: 32562
+  * el: 17438
+
+2. Classification Metrics
+              precision    recall  f1-score   support
+
+       legit     1.0000    1.0000    1.0000      5000
+    phishing     1.0000    1.0000    1.0000      5000
+
+    accuracy                         1.0000     10000
+   macro avg     1.0000    1.0000    1.0000     10000
+weighted avg     1.0000    1.0000    1.0000     10000
+
+3. Confusion Matrix
+[[TN FP]
+ [FN TP]]
+[[5000    0]
+ [   0 5000]]
+TN=5000, FP=0, FN=0, TP=5000
+
+4. Performance
+- Samples tested for timing: 200
+- Average inference time per email: 0.02 ms
